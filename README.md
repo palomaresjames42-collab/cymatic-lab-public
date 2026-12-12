@@ -19,7 +19,7 @@ The public project will prioritize:
 4. References to relevant public literature.
 5. Corrections and community feedback through issues and pull requests.
 
-See [the public roadmap](docs/ROADMAP.md) for contribution boundaries and scope.
+Read the [public CNFT research overview](docs/CNFT-overview.md) and [public roadmap](docs/ROADMAP.md) for the project's research question, evidence standards, contribution boundaries, and scope.
 
 ## What you can find here
 
