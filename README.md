@@ -19,7 +19,7 @@ The public project will prioritize:
 4. References to relevant public literature.
 5. Corrections and community feedback through issues and pull requests.
 
-Read the [public CNFT research overview](docs/CNFT-overview.md) and [public roadmap](docs/ROADMAP.md) for the project's research question, evidence standards, contribution boundaries, and scope.
+Read the [public CNFT research overview](docs/CNFT-overview.md), [annotated scientific bibliography](docs/CNFT-bibliography.md), and [CNFT concept manuscript draft](docs/CNFT-manuscript-draft.md), alongside the [public roadmap](docs/ROADMAP.md). The manuscript is an exploratory draft, not a validated theory or peer-reviewed paper.
 
 ## What you can find here
 
