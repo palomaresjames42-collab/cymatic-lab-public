@@ -47,3 +47,14 @@ Unless a file states otherwise, the documentation and original educational examp
 ## Disclaimer
 
 This project is provided "as is," without warranty. Research descriptions are not professional engineering, medical, legal, or investment advice.
+
+
+## Public website and discoverability
+
+The repository root contains a static educational landing page in `index.html`. Its page title and description summarize the actual software scope; Open Graph and Twitter metadata support link previews. The page deliberately describes the waveform visualization as synthetic data and separates measured data from simulations.
+
+The public website must only be enabled or deployed after the owner verifies the intended hosting URL and approves publication. Do not add a sitemap or canonical URL until the final public origin is confirmed. Search indexing is not guaranteed; use Google Search Console URL Inspection after the site is live and verified.
+
+## Search topics
+
+Suggested repository topics: `cymatics`, `acoustics`, `vibration`, `waveform-analysis`, `signal-processing`, `scientific-computing`, `research-software`, `simulation`, `reproducibility`.
