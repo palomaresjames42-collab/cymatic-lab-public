@@ -8,11 +8,13 @@ This public edition is a high-level project space for reproducible educational d
 
 ## Research status
 
-Concepts and hypotheses discussed here are exploratory. No claim is made that acoustic methods have created a new stable allotrope or a previously unknown material phase. Any such claim requires independent experimental evidence, appropriate characterization, and peer review.
+Concepts and hypotheses discussed here are exploratory. **Cymatic Nucleation Field Theory (CNFT) is a proposed hypothesis framework, not an established or validated physical theory.** The Cymatic Allotrope Generator (CAG) is a proposed research concept; no material conversion is demonstrated or claimed. Any claim of a new stable allotrope or previously unknown material phase requires independent experimental evidence, appropriate characterization, and peer review.
+
+See the [public project status](docs/PROJECT-STATUS.md) for the current public-safe summary.
 
 ## Public roadmap
 
-The public project will prioritize:
+The public project prioritizes:
 1. Clear introductory material on cymatics, acoustics, and wave phenomena.
 2. Small, reviewable educational examples with stated assumptions.
 3. Reproducibility notes and tests for published examples.
@@ -27,6 +29,7 @@ Read the [public CNFT research overview](docs/CNFT-overview.md), [annotated scie
 - General mathematical and computational learning resources
 - Non-proprietary simulation examples as they are reviewed and added
 - Reproducibility, safety, and documentation guidance
+- Public-safe status updates and research-maturity statements
 
 ## Public/private boundary
 
